@@ -28,7 +28,7 @@ jobs:
           USE_GITHUB_TOKEN: "true"
           MODEL: google/${{ vars.GEMINI_MODEL }}
           PROMPT: |
-            Work only in the springpetclinic-rest folder.
+            Work only in this repository.
             Task: ${{ github.event.issue.title }}
             ${{ github.event.issue.body }}
             Read only the files needed for this task.
